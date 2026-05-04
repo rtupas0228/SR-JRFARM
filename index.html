@@ -92,14 +92,14 @@
                 <!-- Information -->
                 <div class="md:w-2/5 bg-green-900 p-12 text-white">
                     <h3 class="text-3xl font-bold mb-6 tracking-tight">Order Details</h3>
-                    <p class="text-green-200 mb-10 leading-relaxed font-light">Fill out the form to send your order directly to our phone. We will confirm your order and schedule your pickup in <b>Tipolo, Mandaue City</b>.</p>
+                    <p class="text-green-200 mb-10 leading-relaxed font-light">Fill out the form to send your order. We will confirm your order and schedule your pickup in <b>Tipolo, Mandaue City</b>.</p>
                     
                     <div class="space-y-6">
                         <div class="flex items-center space-x-4">
-                            <div class="bg-green-800 p-3 rounded-xl">📞</div>
+                            <div class="bg-green-800 p-3 rounded-xl">💬</div>
                             <div>
-                                <p class="text-xs text-green-400 font-bold uppercase">Contact Number</p>
-                                <p class="font-bold">09278738821</p>
+                                <p class="text-xs text-green-400 font-bold uppercase">Messenger</p>
+                                <p class="font-bold">ginalyn.tupas</p>
                             </div>
                         </div>
                         <div class="flex items-center space-x-4">
@@ -156,8 +156,8 @@
                             <input type="text" id="cust_name" placeholder="Enter full name" class="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500" required>
                         </div>
 
-                        <button type="submit" class="w-full bg-green-700 hover:bg-green-800 text-white font-black py-5 rounded-xl transition shadow-lg transform hover:-translate-y-1 uppercase tracking-widest text-sm">
-                            Submit Order to 09278738821
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-black py-5 rounded-xl transition shadow-lg transform hover:-translate-y-1 uppercase tracking-widest text-sm">
+                            Message Order to Ginalyn Tupas
                         </button>
                     </form>
                 </div>
@@ -178,28 +178,26 @@
         document.getElementById('finalOrderForm').addEventListener('submit', function(e) {
             e.preventDefault();
 
-            const phoneNumber = "639278738821"; // PH Country code + your number
-            
+            // Form Data
             const type = document.querySelector('input[name="order_type"]:checked').value;
             const size = document.getElementById('egg_size').value;
             const qty = document.getElementById('qty').value;
             const unit = document.getElementById('unit').value;
             const name = document.getElementById('cust_name').value;
 
-            // Creating the WhatsApp message
-            const message = `*SR. & JR. POULTRY ORDER*%0A` +
-                            `--------------------------%0A` +
-                            `*Customer:* ${name}%0A` +
-                            `*Order Type:* ${type}%0A` +
-                            `*Egg Size:* ${size}%0A` +
-                            `*Quantity:* ${qty} ${unit}%0A` +
-                            `--------------------------%0A` +
-                            `*Pickup Location:* Tipolo, Mandaue City%0A` +
-                            `_Please let me know when I can pick up._`;
+            // Create formatted message
+            const orderSummary = `SR. & JR. POULTRY ORDER\n--------------------------\nCustomer: ${name}\nType: ${type}\nSize: ${size}\nQty: ${qty} ${unit}\n--------------------------\nLocation: Pickup at Tipolo, Mandaue.`;
 
-            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
-            
-            window.open(whatsappUrl, '_blank');
+            // Copy to clipboard (Helpful for Messenger)
+            navigator.clipboard.writeText(orderSummary).then(() => {
+                alert("Order details copied to clipboard! Once Messenger opens, just PASTE and SEND to Ginalyn.");
+                // Open Messenger
+                window.open(`https://m.me/ginalyn.tupas`, '_blank');
+            }).catch(err => {
+                // Fallback if clipboard fails
+                alert("Redirecting to Messenger...");
+                window.open(`https://m.me/ginalyn.tupas`, '_blank');
+            });
         });
     </script>
 </body>
