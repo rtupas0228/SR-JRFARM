@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sr. & Jr. Poultry Farm | Fresh Eggs Mandaue</title>
+    <title>Sr. & Jr. Poultry Farm | A Father & Son Legacy</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -14,137 +14,154 @@
             background-size: cover;
             background-position: center;
         }
+        .story-gradient { background: linear-gradient(to right, #f9f7f2, #ffffff); }
         .price-card { transition: all 0.3s ease; border: 1px solid #eee; }
         .price-card:hover { transform: translateY(-5px); border-color: #2D5A27; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
     </style>
 </head>
 <body>
 
-    <!-- Top Alert -->
-    <div class="bg-yellow-400 text-black text-center py-2 px-4 text-xs md:text-sm font-bold uppercase tracking-widest border-b border-yellow-500">
-        📢 Important: Please order ahead before picking up products in Tipolo, Mandaue.
+    <!-- Alert Bar -->
+    <div class="bg-yellow-400 text-black text-center py-2 px-4 text-[10px] md:text-sm font-bold uppercase tracking-widest">
+        📢 Order ahead before picking up in Tipolo, Mandaue City.
     </div>
 
-    <!-- Nav -->
+    <!-- Navigation -->
     <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 py-4 shadow-sm">
         <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
-            <h1 class="text-xl md:text-2xl font-black text-green-900 tracking-tighter">SR. & JR. <span class="text-yellow-600">POULTRY</span></h1>
-            <div class="flex items-center space-x-4">
-                <span class="hidden md:inline text-gray-500 text-sm font-medium">📍 Tipolo, Mandaue City</span>
-                <a href="#order" class="bg-green-700 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-green-800 transition">ORDER NOW</a>
+            <div>
+                <h1 class="text-xl md:text-2xl font-black text-green-900 tracking-tighter leading-none">SR. & JR. <span class="text-yellow-600">POULTRY</span></h1>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-[0.2em] mt-1">Established 2024</p>
             </div>
+            <a href="#order" class="bg-blue-600 text-white px-5 py-2 rounded-full text-xs font-bold hover:bg-blue-700 transition shadow-md">ORDER NOW</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header class="hero-bg h-[65vh] flex items-center justify-center text-center px-6">
+    <header class="hero-bg h-[70vh] flex items-center justify-center text-center px-6">
         <div class="max-w-3xl">
-            <h2 class="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight">Fresh From Our Farm To Your Table</h2>
-            <p class="text-lg md:text-xl text-gray-200 mb-8 font-light">Premium quality eggs at the best prices in Mandaue City. Retail and Wholesale available daily.</p>
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="#order" class="bg-yellow-500 hover:bg-yellow-600 text-black px-10 py-4 rounded-xl font-black text-lg transition shadow-2xl">START ORDER</a>
-                <a href="#prices" class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white px-10 py-4 rounded-xl font-bold text-lg border border-white/30 transition">VIEW PRICES</a>
+            <h2 class="text-4xl md:text-7xl font-extrabold text-white mb-4 leading-tight tracking-tight">Family Values, <br>Farm Freshness.</h2>
+            <p class="text-base md:text-xl text-gray-200 mb-8 font-light italic">"Built by a father's wisdom, driven by a son's passion."</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#order" class="bg-yellow-500 text-black px-10 py-4 rounded-xl font-black transition shadow-2xl hover:scale-105 transform">PLACE AN ORDER</a>
+                <a href="#story" class="bg-white/10 backdrop-blur-md text-white px-10 py-4 rounded-xl font-bold border border-white/30 transition hover:bg-white/20">OUR STORY</a>
             </div>
         </div>
     </header>
 
+    <!-- HEARTFELT STORY SECTION -->
+    <section id="story" class="py-20 px-6 story-gradient">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h3 class="text-sm font-bold text-yellow-600 uppercase tracking-widest mb-2">The Heart of Our Farm</h3>
+                <h4 class="text-3xl md:text-4xl font-extrabold text-green-900 mb-6 leading-tight">A Legacy Between Father and Son</h4>
+                <p class="text-gray-600 leading-relaxed mb-4">
+                    Founded in 2024, <span class="font-bold text-green-800">Sr. & Jr. Poultry Farm</span> was born from a simple shared dream between a father and his son. 
+                </p>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    The "Sr." represents the foundation—years of hard-earned wisdom and the value of honest work. The "Jr." represents the future—the drive to innovate and bring the freshest produce to our modern community in Mandaue. 
+                </p>
+                <div class="bg-white p-6 rounded-2xl border-l-4 border-yellow-500 shadow-sm italic text-gray-700">
+                    "We don't just sell eggs; we share the same quality we serve on our own family table. From our family to yours, we promise only the best."
+                </div>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="h-64 bg-gray-200 rounded-3xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover" alt="Father and son farm">
+                </div>
+                <div class="h-64 bg-gray-200 rounded-3xl mt-8 overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover" alt="Poultry farm">
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Pricing Grid -->
-    <section id="prices" class="py-20 px-6 max-w-6xl mx-auto">
-        <div class="text-center mb-16">
-            <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Our Price List</h3>
-            <p class="text-gray-500 max-w-2xl mx-auto font-medium">We offer competitive pricing for both individual households and businesses. All prices below are per tray (30 eggs).</p>
+    <section id="prices" class="py-16 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-extrabold text-gray-900 mb-2 tracking-tight">Farm Fresh Prices</h3>
+            <p class="text-gray-500 text-sm">Honest pricing per tray (30 eggs)</p>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
-            <div class="price-card bg-white p-8 rounded-2xl text-center">
-                <h4 class="text-yellow-600 font-bold uppercase text-xs mb-2">Jumbo</h4>
-                <p class="text-3xl font-black text-gray-800 tracking-tighter">₱265</p>
-                <p class="text-gray-400 text-xs mt-2">Per Tray</p>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div class="price-card bg-white p-6 rounded-2xl text-center">
+                <span class="text-yellow-600 font-bold uppercase text-[10px]">Jumbo</span>
+                <p class="text-2xl font-black text-gray-800">₱265</p>
             </div>
-            <div class="price-card bg-white p-8 rounded-2xl text-center">
-                <h4 class="text-yellow-600 font-bold uppercase text-xs mb-2">Extra Large</h4>
-                <p class="text-3xl font-black text-gray-800 tracking-tighter">₱250</p>
-                <p class="text-gray-400 text-xs mt-2">Per Tray</p>
+            <div class="price-card bg-white p-6 rounded-2xl text-center">
+                <span class="text-yellow-600 font-bold uppercase text-[10px]">Extra Large</span>
+                <p class="text-2xl font-black text-gray-800">₱250</p>
             </div>
-            <div class="price-card bg-white p-8 rounded-2xl text-center border-green-600">
-                <h4 class="text-yellow-600 font-bold uppercase text-xs mb-2">Large</h4>
-                <p class="text-3xl font-black text-gray-800 tracking-tighter">₱235</p>
-                <p class="text-gray-400 text-xs mt-2">Per Tray</p>
+            <div class="price-card bg-white p-6 rounded-2xl text-center border-green-700/30">
+                <span class="text-yellow-600 font-bold uppercase text-[10px]">Large</span>
+                <p class="text-2xl font-black text-gray-800">₱235</p>
             </div>
-            <div class="price-card bg-white p-8 rounded-2xl text-center">
-                <h4 class="text-yellow-600 font-bold uppercase text-xs mb-2">Medium</h4>
-                <p class="text-3xl font-black text-gray-800 tracking-tighter">₱225</p>
-                <p class="text-gray-400 text-xs mt-2">Per Tray</p>
+            <div class="price-card bg-white p-6 rounded-2xl text-center">
+                <span class="text-yellow-600 font-bold uppercase text-[10px]">Medium</span>
+                <p class="text-2xl font-black text-gray-800">₱225</p>
             </div>
-            <div class="price-card bg-white p-8 rounded-2xl text-center">
-                <h4 class="text-yellow-600 font-bold uppercase text-xs mb-2">Small</h4>
-                <p class="text-3xl font-black text-gray-800 tracking-tighter">₱210</p>
-                <p class="text-gray-400 text-xs mt-2">Per Tray</p>
+            <div class="price-card bg-white p-6 rounded-2xl text-center">
+                <span class="text-yellow-600 font-bold uppercase text-[10px]">Small</span>
+                <p class="text-2xl font-black text-gray-800">₱210</p>
             </div>
         </div>
     </section>
 
     <!-- Order Form Section -->
-    <section id="order" class="py-20 bg-gray-100 px-6">
+    <section id="order" class="py-16 bg-gray-50 px-6">
         <div class="max-w-5xl mx-auto">
-            <div class="bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col md:flex-row border border-gray-200">
+            <div class="bg-white rounded-[2rem] shadow-xl overflow-hidden flex flex-col md:flex-row border border-gray-200">
                 
-                <!-- Information -->
-                <div class="md:w-2/5 bg-green-900 p-12 text-white">
-                    <h3 class="text-3xl font-bold mb-6 tracking-tight">Order Details</h3>
-                    <p class="text-green-200 mb-10 leading-relaxed font-light">Fill out the form to send your order. We will confirm your order and schedule your pickup in <b>Tipolo, Mandaue City</b>.</p>
+                <!-- Sidebar -->
+                <div class="md:w-2/5 bg-green-900 p-10 text-white">
+                    <h3 class="text-2xl font-bold mb-4">Ready to Order?</h3>
+                    <p class="text-green-200 mb-8 text-sm font-light leading-relaxed">Fill out your details. Once you submit, your order is copied and Messenger will open for you to paste and send to Ginalyn.</p>
                     
-                    <div class="space-y-6">
-                        <div class="flex items-center space-x-4">
-                            <div class="bg-green-800 p-3 rounded-xl">💬</div>
-                            <div>
-                                <p class="text-xs text-green-400 font-bold uppercase">Messenger</p>
-                                <p class="font-bold">ginalyn.tupas</p>
-                            </div>
+                    <div class="space-y-4 text-sm">
+                        <div class="flex items-center space-x-3">
+                            <span class="bg-green-800 p-2 rounded-lg">📍</span>
+                            <span>Tipolo, Mandaue City</span>
                         </div>
-                        <div class="flex items-center space-x-4">
-                            <div class="bg-green-800 p-3 rounded-xl">📍</div>
-                            <div>
-                                <p class="text-xs text-green-400 font-bold uppercase">Pickup Location</p>
-                                <p class="font-bold">Tipolo, Mandaue City</p>
-                            </div>
+                        <div class="flex items-center space-x-3">
+                            <span class="bg-green-800 p-2 rounded-lg">💬</span>
+                            <span>Message: Ginalyn Tupas</span>
                         </div>
                     </div>
                 </div>
 
-                <!-- Form -->
-                <div class="md:w-3/5 p-12">
-                    <form id="finalOrderForm" class="space-y-5">
-                        <div class="grid grid-cols-2 gap-4">
-                            <label class="cursor-pointer group">
+                <!-- Form Area -->
+                <div class="md:w-3/5 p-10">
+                    <form id="orderForm" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
                                 <input type="radio" name="order_type" value="Retail" class="peer hidden" checked>
-                                <div class="text-center py-3 border-2 rounded-xl peer-checked:border-green-600 peer-checked:bg-green-50 font-bold transition group-hover:bg-gray-50">Retail</div>
+                                <div class="text-center py-2 border-2 rounded-xl peer-checked:border-green-600 peer-checked:bg-green-50 font-bold text-sm">Retail</div>
                             </label>
-                            <label class="cursor-pointer group">
+                            <label class="cursor-pointer">
                                 <input type="radio" name="order_type" value="Wholesale" class="peer hidden">
-                                <div class="text-center py-3 border-2 rounded-xl peer-checked:border-green-600 peer-checked:bg-green-50 font-bold transition group-hover:bg-gray-50">Wholesale</div>
+                                <div class="text-center py-2 border-2 rounded-xl peer-checked:border-green-600 peer-checked:bg-green-50 font-bold text-sm">Wholesale</div>
                             </label>
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Egg Size Selection</label>
-                            <select id="egg_size" class="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500 font-bold">
-                                <option value="Jumbo (₱265/tray)">Jumbo — ₱265 / Tray</option>
-                                <option value="Extra Large (₱250/tray)">Extra Large — ₱250 / Tray</option>
-                                <option value="Large (₱235/tray)">Large — ₱235 / Tray</option>
-                                <option value="Medium (₱225/tray)">Medium — ₱225 / Tray</option>
-                                <option value="Small (₱210/tray)">Small — ₱210 / Tray</option>
+                            <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1 tracking-widest">Select Egg Size</label>
+                            <select id="egg_size" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500 font-bold text-sm">
+                                <option value="Jumbo (₱265)">Jumbo — ₱265</option>
+                                <option value="Extra Large (₱250)">Extra Large — ₱250</option>
+                                <option value="Large (₱235)">Large — ₱235</option>
+                                <option value="Medium (₱225)">Medium — ₱225</option>
+                                <option value="Small (₱210)">Small — ₱210</option>
                             </select>
                         </div>
 
-                        <div class="grid grid-cols-2 gap-4">
+                        <div class="grid grid-cols-2 gap-3">
                             <div>
-                                <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Quantity</label>
-                                <input type="number" id="qty" placeholder="Amount" class="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500" required>
+                                <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1 tracking-widest">How Many?</label>
+                                <input type="number" id="qty" placeholder="Amount" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-xl text-sm" required>
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Unit</label>
-                                <select id="unit" class="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500 font-bold">
+                                <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1 tracking-widest">Unit</label>
+                                <select id="unit" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-xl text-sm font-bold">
                                     <option value="Trays">Trays</option>
                                     <option value="Pieces">Pieces</option>
                                 </select>
@@ -152,12 +169,12 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Your Name</label>
-                            <input type="text" id="cust_name" placeholder="Enter full name" class="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:ring-2 focus:ring-green-500" required>
+                            <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1 tracking-widest">Customer Name</label>
+                            <input type="text" id="cust_name" placeholder="Enter your name" class="w-full p-3 bg-gray-50 border border-gray-200 rounded-xl text-sm" required>
                         </div>
 
-                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-black py-5 rounded-xl transition shadow-lg transform hover:-translate-y-1 uppercase tracking-widest text-sm">
-                            Message Order to Ginalyn Tupas
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-black py-4 rounded-xl shadow-lg transition transform hover:-translate-y-1 uppercase tracking-[0.2em] text-[10px] mt-4">
+                            Submit Order via Messenger
                         </button>
                     </form>
                 </div>
@@ -166,36 +183,32 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 text-center text-gray-400 bg-white">
-        <p class="font-bold text-gray-900 uppercase tracking-widest text-sm">Sr. & Jr. Poultry Farm</p>
-        <p class="text-xs mt-2">📍 Tipolo, Mandaue City, Cebu</p>
-        <div class="mt-8 opacity-50 text-[10px]">
-            © 2023 Fresh Farm Management System. All Rights Reserved.
+    <footer class="py-16 text-center bg-white border-t border-gray-100">
+        <h5 class="text-2xl font-black text-green-900 tracking-tighter">SR. & JR. POULTRY</h5>
+        <p class="text-[10px] text-gray-400 uppercase tracking-widest mt-2 font-bold">A Father & Son Legacy • Est. 2024</p>
+        <p class="text-xs text-gray-500 mt-1">Tipolo, Mandaue City, Cebu</p>
+        <div class="mt-10 opacity-30 text-[9px]">
+            © 2024 - 2025 Sr. & Jr. Poultry Farm. All Rights Reserved.
         </div>
     </footer>
 
     <script>
-        document.getElementById('finalOrderForm').addEventListener('submit', function(e) {
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
             e.preventDefault();
 
-            // Form Data
             const type = document.querySelector('input[name="order_type"]:checked').value;
             const size = document.getElementById('egg_size').value;
             const qty = document.getElementById('qty').value;
             const unit = document.getElementById('unit').value;
             const name = document.getElementById('cust_name').value;
 
-            // Create formatted message
-            const orderSummary = `SR. & JR. POULTRY ORDER\n--------------------------\nCustomer: ${name}\nType: ${type}\nSize: ${size}\nQty: ${qty} ${unit}\n--------------------------\nLocation: Pickup at Tipolo, Mandaue.`;
+            const orderSummary = `SR. & JR. POULTRY ORDER\n--------------------------\nCustomer: ${name}\nOrder Type: ${type}\nSize: ${size}\nQuantity: ${qty} ${unit}\n--------------------------\nPickup Location: Tipolo, Mandaue City.\nFamily Legacy Since 2024.`;
 
-            // Copy to clipboard (Helpful for Messenger)
+            // Auto-copy for the customer
             navigator.clipboard.writeText(orderSummary).then(() => {
-                alert("Order details copied to clipboard! Once Messenger opens, just PASTE and SEND to Ginalyn.");
-                // Open Messenger
+                alert("Order details copied! Once Messenger opens, PASTE your order into the chat with Ginalyn.");
                 window.open(`https://m.me/ginalyn.tupas`, '_blank');
-            }).catch(err => {
-                // Fallback if clipboard fails
-                alert("Redirecting to Messenger...");
+            }).catch(() => {
                 window.open(`https://m.me/ginalyn.tupas`, '_blank');
             });
         });
